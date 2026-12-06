@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة pydoe لـ APL.
 
-مكتبة pydoe للغة APL.
+مكتبة pydoe — مكتبة pydoe للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية pydoe، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -74,8 +74,6 @@ PYDOE_FUNCS = {
     "بيدوي_وبتيمال_الجوريثمس_سيمبل_يكستشانج_وين_ميتشيل": "pydoe.optimal.algorithms.simple_exchange_wynn_mitchell",
     "بيدوي_وبتيمال_الجوريثمس_فيدوروف": "pydoe.optimal.algorithms.fedorov",
     "بيدوي_وبتيمال_الجوريثمس_موديفيد_فيدوروف": "pydoe.optimal.algorithms.modified_fedorov",
-    "بيدوي_وبتيمال_فيشير_جاكوبيان_وبتيمال_ديسيجن": "pydoe.optimal.fisher.jacobian_optimal_design",
-    "بيدوي_وبتيمال_فيشير_فيشير_ينفورماتيون": "pydoe.optimal.fisher.fisher_information",
     "بيدوي_وبتيمال_كريتيريون_ا_وبتيماليتي": "pydoe.optimal.criterion.a_optimality",
     "بيدوي_وبتيمال_كريتيريون_ت_وبتيماليتي": "pydoe.optimal.criterion.t_optimality",
     "بيدوي_وبتيمال_كريتيريون_ج_وبتيماليتي": "pydoe.optimal.criterion.g_optimality",
@@ -101,12 +99,12 @@ PYDOE_FUNCS = {
 PYDOE_CONSTS = {
 }
 
-IMPORT_MODULES = ['pydoe', 'pydoe.clustering.k_means_sampling', 'pydoe.debug', 'pydoe.factorial.blocking', 'pydoe.factorial.factorial', 'pydoe.factorial.fold', 'pydoe.factorial.gsd', 'pydoe.factorial.john_three_quarter', 'pydoe.factorial.latin_square', 'pydoe.factorial.plackett_burman', 'pydoe.mixture.axial', 'pydoe.mixture.extreme_vertices', 'pydoe.mixture.process', 'pydoe.mixture.simplex', 'pydoe.optimal.algorithms', 'pydoe.optimal.criterion', 'pydoe.optimal.efficiency', 'pydoe.optimal.fisher', 'pydoe.optimal.model', 'pydoe.optimal.optimal', 'pydoe.optimal.utils', 'pydoe.response_surface.blocking', 'pydoe.response_surface.box_behnken', 'pydoe.response_surface.center_design', 'pydoe.response_surface.central_composite', 'pydoe.response_surface.doehlert', 'pydoe.response_surface.small_composite', 'pydoe.response_surface.star', 'pydoe.response_surface.union', 'pydoe.sensitivity_analysis.morris', 'pydoe.sensitivity_analysis.saltelli', 'pydoe.sequential.acquisition', 'pydoe.sequential.adaptive', 'pydoe.sequential.gaussian_process', 'pydoe.space_filling.quasi_random.cranley_patterson_shift', 'pydoe.space_filling.quasi_random.faure', 'pydoe.space_filling.quasi_random.halton', 'pydoe.space_filling.quasi_random.hammersley', 'pydoe.space_filling.quasi_random.korobov', 'pydoe.space_filling.quasi_random.niederreiter', 'pydoe.space_filling.quasi_random.rank1', 'pydoe.space_filling.quasi_random.sobol', 'pydoe.space_filling.quasi_random.sukharev', 'pydoe.space_filling.stochastic.distance_designs', 'pydoe.space_filling.stochastic.lhs', 'pydoe.space_filling.stochastic.maxpro', 'pydoe.space_filling.stochastic.nested_lhs', 'pydoe.space_filling.stochastic.nolh', 'pydoe.space_filling.stochastic.oa_lhd', 'pydoe.space_filling.stochastic.random_uniform', 'pydoe.space_filling.stochastic.sliced_lhs', 'pydoe.sparse_grid.sparse_grid', 'pydoe.specialized.definitive_screening', 'pydoe.specialized.supersaturated', 'pydoe.taguchi.taguchi', 'pydoe.utils.build_regression_matrix', 'pydoe.utils.iman_conover', 'pydoe.utils.utils', 'pydoe.utils.var_regression_matrix']
+IMPORT_MODULES = ['pydoe', 'pydoe.clustering.k_means_sampling', 'pydoe.debug', 'pydoe.factorial.blocking', 'pydoe.factorial.factorial', 'pydoe.factorial.fold', 'pydoe.factorial.gsd', 'pydoe.factorial.john_three_quarter', 'pydoe.factorial.latin_square', 'pydoe.factorial.plackett_burman', 'pydoe.mixture.axial', 'pydoe.mixture.extreme_vertices', 'pydoe.mixture.process', 'pydoe.mixture.simplex', 'pydoe.optimal.algorithms', 'pydoe.optimal.criterion', 'pydoe.optimal.efficiency', 'pydoe.optimal.model', 'pydoe.optimal.optimal', 'pydoe.optimal.utils', 'pydoe.response_surface.blocking', 'pydoe.response_surface.box_behnken', 'pydoe.response_surface.center_design', 'pydoe.response_surface.central_composite', 'pydoe.response_surface.doehlert', 'pydoe.response_surface.small_composite', 'pydoe.response_surface.star', 'pydoe.response_surface.union', 'pydoe.sensitivity_analysis.morris', 'pydoe.sensitivity_analysis.saltelli', 'pydoe.sequential.acquisition', 'pydoe.sequential.adaptive', 'pydoe.sequential.gaussian_process', 'pydoe.space_filling.quasi_random.cranley_patterson_shift', 'pydoe.space_filling.quasi_random.faure', 'pydoe.space_filling.quasi_random.halton', 'pydoe.space_filling.quasi_random.hammersley', 'pydoe.space_filling.quasi_random.korobov', 'pydoe.space_filling.quasi_random.niederreiter', 'pydoe.space_filling.quasi_random.rank1', 'pydoe.space_filling.quasi_random.sobol', 'pydoe.space_filling.quasi_random.sukharev', 'pydoe.space_filling.stochastic.distance_designs', 'pydoe.space_filling.stochastic.lhs', 'pydoe.space_filling.stochastic.maxpro', 'pydoe.space_filling.stochastic.nested_lhs', 'pydoe.space_filling.stochastic.nolh', 'pydoe.space_filling.stochastic.oa_lhd', 'pydoe.space_filling.stochastic.random_uniform', 'pydoe.space_filling.stochastic.sliced_lhs', 'pydoe.sparse_grid.sparse_grid', 'pydoe.specialized.definitive_screening', 'pydoe.specialized.supersaturated', 'pydoe.taguchi.taguchi', 'pydoe.utils.build_regression_matrix', 'pydoe.utils.iman_conover', 'pydoe.utils.utils', 'pydoe.utils.var_regression_matrix']
 IMPORT_CHECK = r"(?<![\w.])(?:pydoe)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 PYDOE_HELP = [
-    "# pydoe - مكتبة pydoe للغة APL",
+    "# pydoe - مكتبة pydoe — مكتبة pydoe للغة APL للغة APL",
 ]
 
 _PYDOE_TOKEN = re.compile(
