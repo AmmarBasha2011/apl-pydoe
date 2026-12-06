@@ -24,7 +24,7 @@ pip install pydoe
 
 ## الكلمات اللي بتضيفها
 
-**87 عنصراً عربياً** (الدوال: 87، الثوابت: 0).
+**85 عنصراً عربياً** (الدوال: 85، الثوابت: 0).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -93,8 +93,6 @@ pip install pydoe
 | `بيدوي_وبتيمال_الجوريثمس_سيمبل_يكستشانج_وين_ميتشيل` | `pydoe.optimal.algorithms.simple_exchange_wynn_mitchell` | دالة |
 | `بيدوي_وبتيمال_الجوريثمس_فيدوروف` | `pydoe.optimal.algorithms.fedorov` | دالة |
 | `بيدوي_وبتيمال_الجوريثمس_موديفيد_فيدوروف` | `pydoe.optimal.algorithms.modified_fedorov` | دالة |
-| `بيدوي_وبتيمال_فيشير_جاكوبيان_وبتيمال_ديسيجن` | `pydoe.optimal.fisher.jacobian_optimal_design` | دالة |
-| `بيدوي_وبتيمال_فيشير_فيشير_ينفورماتيون` | `pydoe.optimal.fisher.fisher_information` | دالة |
 | `بيدوي_وبتيمال_كريتيريون_ا_وبتيماليتي` | `pydoe.optimal.criterion.a_optimality` | دالة |
 | `بيدوي_وبتيمال_كريتيريون_ت_وبتيماليتي` | `pydoe.optimal.criterion.t_optimality` | دالة |
 | `بيدوي_وبتيمال_كريتيريون_ج_وبتيماليتي` | `pydoe.optimal.criterion.g_optimality` | دالة |
