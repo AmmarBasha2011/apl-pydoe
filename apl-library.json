@@ -1,20 +1,20 @@
 {
-  "name": "pydoe",
-  "package": "pydoe",
-  "version": "1.0.0",
-  "title": "مكتبة pydoe — مكتبة pydoe للغة APL للغة APL",
-  "description": "مكتبة pydoe للغة APL. كلمات عربية للغة APL تلف حزمة pydoe.",
-  "entry": "pydoe_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pydoe"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pydoe"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pydoe"
+ "name": "pydoe",
+ "package": "pydoe",
+ "version": "1.0.0",
+ "title": "مكتبة pydoe للغة APL",
+ "description": "مكتبة pydoe للغة APL. كلمات عربية للغة APL تلف حزمة pydoe.",
+ "entry": "pydoe_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pydoe"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pydoe"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pydoe"
 }
