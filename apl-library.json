@@ -3,7 +3,7 @@
  "package": "pydoe",
  "version": "1.0.0",
  "title": "مكتبة pydoe للغة APL",
- "description": "مكتبة pydoe للغة APL. كلمات عربية للغة APL تلف حزمة pydoe.",
+ "description": "تصميم التجارب الإحصائية بأسماء عربية: العوامل والتقليع والتجميع.",
  "entry": "pydoe_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
